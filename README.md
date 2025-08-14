@@ -1,50 +1,20 @@
-📊 Power BI Data Cleaning & Analysis Project
-📝 Overview
+# 📊 Power BI Data Cleaning & Analysis Project
 
-This project demonstrates Data Cleaning, Data Transformation, and Data Visualization in Microsoft Power BI.
-The dataset was cleaned using Power Query Editor, followed by DAX measures and insightful visualizations to represent business trends.
-
-📂 Project Files
-
-Project.pbix → Main Power BI file containing all visuals, measures, and cleaned data
-
-Dataset.xlsx → Original dataset before cleaning
-
-README.md → Project documentation (this file)
-
-Exported_Reports.pdf → (Optional) PDF export of the dashboard
-
-🛠 Tools & Technologies
-
-Microsoft Power BI (Desktop)
-
-Power Query Editor (for Data Cleaning)
-
-DAX (for calculated columns & measures)
-
-Excel (for initial dataset)
-
-📋 Features
-
-✔ Data Cleaning (Removing Nulls, Duplicates, Fixing Data Types)
-✔ DAX Measures for Aggregations & Calculations
-✔ Interactive Visuals (Bar Charts, Line Graphs, KPIs, Bonus Chart)
-✔ Filters & Slicers for Dynamic Analysis
-✔ Professionally Designed Dashboard
-
-📸 Dashboard Preview
+## 📌 Overview
+This project demonstrates **complete data cleaning, transformation, and visualization** in **Power BI**.  
+It covers step-by-step data preparation in **Power Query**, DAX calculations, and interactive dashboard creation.
 
 
-(Replace with actual screenshot of your Power BI dashboard)
+---
 
-📊 Bonus Chart
+##  🚀 How to Use
 
-Added an extra chart for additional insights — e.g., a Donut Chart showing category-wise distribution.
+**Download the .pbix file from the repository.**
 
-🚀 How to Use
+**Open it in Power BI Desktop.**
 
-Download the .pbix file from this repository.
+**Refresh the dataset if needed.**
 
-Open it in Power BI Desktop.
+**Explore the dashboard with slicers & filters.**
 
-Explore the Report View and interact with the visuals.
+
